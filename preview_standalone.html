@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Altitut × FIU Pino Center — Integration Preview</title>
+    <style>
+        /* BASE RESET & GLOBAL STYLES */
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            background-color: #f0f2f5;
+            font-family: "frank-new", Helvetica, Arial, sans-serif;
+            padding: 40px 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        h2 { margin-bottom: 12px; color: #081e3f; font-size: 24px; font-weight: 700; }
+        .section-label {
+            text-align: center;
+            margin-bottom: 6px;
+            color: #666;
+            font-size: 14px;
+            letter-spacing: 0.5px;
+            text-transform: uppercase;
+        }
+        .section { margin-bottom: 60px; width: 100%; max-width: 1060px; }
+        .grid-mock { 
+            display: grid; 
+            grid-template-columns: repeat(3, 1fr); 
+            gap: 16px; 
+            max-width: 1060px;
+            margin: 0 auto;
+            background-color: #ffcc00; /* FIU Gold – matches the Pino Center grid background */
+            padding: 24px;
+        }
+
+        /* --- COPY BELOW THIS LINE FOR FIU CSS --- */
+
+        /* FIU Card Styles */
+        .pino-card-wrapper {
+            display: block;
+            width: 100%;
+            text-decoration: none;
+            font-family: "frank-new", Helvetica, Arial, sans-serif;
+            background: #fff;
+            overflow: hidden;
+        }
+
+        .thumb-grid-wrapper {
+            position: relative;
+            width: 100%;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .thumb-grid-wrapper img {
+            display: block;
+            width: 100%;
+            height: auto;
+            object-fit: cover;
+            aspect-ratio: 4/5; 
+        }
+
+        .card-content {
+            background-color: #081e3f; /* FIU Navy */
+            min-height: 80px;
+            padding: 16px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            transition: background-color 0.2s ease;
+        }
+
+        .card-content span {
+            color: #ffcc00; /* FIU Gold */
+            font-size: 18px;
+            font-weight: 700;
+            text-transform: uppercase;
+            line-height: 1.2;
+            letter-spacing: 1px;
+        }
+
+        .pino-card-wrapper:hover .card-content {
+            background-color: #06152e;
+        }
+
+        /* --- END FIU CSS --- */
+
+        @media (max-width: 768px) {
+            .grid-mock { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="section">
+        <p class="section-label">Preview — How the card appears in the Pino Center grid</p>
+        <h2 style="text-align: center; margin-bottom: 20px;">Card Component Preview</h2>
+        
+        <!-- GRID MOCKUP — Gold background matches the Pino Center page -->
+        <div class="grid-mock">
+            <!-- Altitut Card -->
+            <a class="pino-card-wrapper" href="./altitut_detail.html">
+                <div class="thumb-grid-wrapper">
+                    <img src="images/Fund-Your-Startup.png" alt="Altitut — Fund Your Startup While In College">
+                    <div class="card-content">
+                        <span>Altitut Program</span>
+                    </div>
+                </div>
+            </a>
+
+            <!-- Placeholder Card to show alignment -->
+            <div style="opacity: 0.4; pointer-events: none;" class="pino-card-wrapper">
+                <div class="thumb-grid-wrapper">
+                    <div style="background: #ccc; width: 100%; aspect-ratio: 4/5;"></div>
+                    <div class="card-content">
+                        <span>Another Program</span>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Placeholder Card -->
+            <div style="opacity: 0.4; pointer-events: none;" class="pino-card-wrapper">
+                <div class="thumb-grid-wrapper">
+                    <div style="background: #ccc; width: 100%; aspect-ratio: 4/5;"></div>
+                    <div class="card-content">
+                        <span>Global Initiatives</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>

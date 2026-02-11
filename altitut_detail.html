@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Altitut — Fund Your Startup | FIU Pino Center</title>
+    <meta name="description" content="Altitut partners with the Eugenio Pino and Family Global Entrepreneurship Center to help FIU students win startup competitions, secure funding, and launch ventures.">
+    <link rel="stylesheet" href="fiu_integration.css">
+    <style>
+        .detail-image {
+            width: 100%;
+            height: auto;
+            margin: 24px 0;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+
+        /* Split layout — matches FIU detail page pattern */
+        .split-section {
+            display: flex;
+            gap: 40px;
+            align-items: flex-start;
+            margin: 32px 0;
+        }
+        .split-section > .split-image {
+            flex: 0 0 48%;
+            max-width: 48%;
+        }
+        .split-section > .split-text {
+            flex: 1;
+        }
+        .split-image img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        /* Resource Cards */
+        .resource-link-card {
+            background: #f8f9fa;
+            border: 1px solid #e9ecef;
+            padding: 28px 24px;
+            text-align: center;
+            transition: transform 0.2s, box-shadow 0.2s;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+        .resource-link-card:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 16px rgba(0,0,0,0.1);
+            background: #fff;
+        }
+        .resource-link-card h3 {
+            color: #081e3f;
+            margin-top: 0;
+            margin-bottom: 8px;
+            font-size: 1.15rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+        .resource-link-card p {
+            font-size: 0.95rem;
+            color: #555;
+            margin-bottom: 20px;
+            flex-grow: 1;
+            line-height: 1.5;
+        }
+        .resource-link-card a.cta-button {
+            text-decoration: none;
+        }
+
+        /* App Store Badge */
+        .app-store-badge {
+            display: inline-block;
+            margin-top: 16px;
+        }
+        .app-store-badge img {
+            height: 44px;
+            width: auto;
+        }
+
+        /* Key Stats Banner */
+        .stats-banner {
+            display: flex;
+            justify-content: center;
+            gap: 48px;
+            background-color: #081e3f;
+            color: #ffcc00;
+            padding: 32px 24px;
+            margin: 32px 0;
+            text-align: center;
+            flex-wrap: wrap;
+        }
+        .stat-item {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        .stat-number {
+            font-size: 2.2rem;
+            font-weight: 700;
+            line-height: 1;
+            margin-bottom: 6px;
+        }
+        .stat-label {
+            font-size: 0.85rem;
+            color: #fff;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        /* Highlight list */
+        .highlight-list {
+            list-style: none;
+            padding: 0;
+        }
+        .highlight-list li {
+            padding: 10px 0;
+            border-bottom: 1px solid #eee;
+            font-size: 1rem;
+            line-height: 1.6;
+            color: #333;
+        }
+        .highlight-list li:last-child {
+            border-bottom: none;
+        }
+        .highlight-list li strong {
+            color: #081e3f;
+        }
+
+        /* Fix contrast for buttons inside resource cards */
+        .resource-link-card .cta-button {
+            color: #081e3f !important;
+        }
+        .resource-link-card .cta-button.secondary {
+            color: #fff !important;
+        }
+        .resource-link-card .cta-button.outline {
+            color: #081e3f !important;
+        }
+        .resource-link-card .cta-button:hover {
+            color: #fff !important;
+            text-decoration: none;
+        }
+
+        @media (max-width: 768px) {
+            .split-section {
+                flex-direction: column;
+            }
+            .split-section > .split-image {
+                flex: 1;
+                max-width: 100%;
+            }
+            .stats-banner {
+                gap: 24px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Main Content Area (Matches FIU Pino Center Detail Layout) -->
+    <main class="detail-page-container">
+        <div class="content-wrapper">
+            
+            <h1 class="detail-title">Fund Your Startup While in College</h1>
+
+            <div class="detail-text">
+                <p><strong>Altitut</strong> partners with the <strong>Eugenio Pino and Family Global Entrepreneurship Center</strong> to give FIU students a direct path from idea to funded venture. Our AI-powered platform connects you with startup competitions, sharpens your pitch, and guides you from concept to launch—all on your schedule.</p>
+            </div>
+
+            <!-- Stats Banner -->
+            <div class="stats-banner">
+                <div class="stat-item">
+                    <span class="stat-number">$500K+</span>
+                    <span class="stat-label">Raised by Students</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">100+</span>
+                    <span class="stat-label">Competitions Listed</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">24/7</span>
+                    <span class="stat-label">AI Pitch Coach</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">Free</span>
+                    <span class="stat-label">For FIU Students</span>
+                </div>
+            </div>
+
+            <!-- Section: How It Works — Split Layout -->
+            <h2 class="detail-subtitle">How It Works</h2>
+
+            <div class="split-section">
+                <div class="split-image">
+                    <img src="images/Main.png" alt="Altitut funding opportunities on mobile" class="detail-image" style="margin:0;">
+                </div>
+                <div class="split-text">
+                    <div class="detail-text">
+                        <p>Altitut replaces the guesswork of entrepreneurship with a structured, three-step process proven to help students win funding.</p>
+                        <ul class="highlight-list">
+                            <li><strong>Discover Opportunities:</strong> Access a curated database of competitions, grants, and accelerators—from campus pitch nights to federal SBIR programs. Filtered by your stage and industry, so you only see what's relevant to you.</li>
+                            <li><strong>Sharpen Your Pitch:</strong> Practice with your 24/7 AI pitch coach. Record video pitches, get instant feedback on delivery and content, and iterate until you're competition-ready.</li>
+                            <li><strong>Launch Your Venture:</strong> Use structured frameworks to validate your idea with real customers, build an MVP, and track your progress from first concept to funded startup.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Section: Funding Dashboard -->
+            <h2 class="detail-subtitle">Your Competition Dashboard</h2>
+            <div class="detail-text">
+                <p>Stop searching across dozens of websites. Altitut aggregates competitions, grants, and accelerators into one dashboard—with deadlines, eligibility requirements, and prize amounts at a glance. Filter by industry, location, stage, and funding type to find exactly what fits your venture.</p>
+                <img src="images/Funding-Opportunities-MacBook.webp" alt="Altitut funding dashboard showing competitions and deadlines" class="detail-image" style="margin-top: 16px;">
+            </div>
+
+            <!-- Section: Access the Platform -->
+            <h2 class="detail-subtitle">Access the Altitut Platform</h2>
+            <div class="detail-text">
+                <p>Get started on web or mobile. Sign up with your FIU email to instantly unlock a personalized list of competitions you can win.</p>
+                <div class="resource-grid">
+                    
+                    <div class="resource-link-card">
+                        <h3>Main Platform</h3>
+                        <p>The central hub for resources, learning modules, and program management for educators and students.</p>
+                        <a href="https://altitut.ai" target="_blank" class="cta-button secondary" style="width: 100%; box-sizing: border-box;">Visit Altitut.ai</a>
+                    </div>
+
+                    <div class="resource-link-card">
+                        <h3>Student App</h3>
+                        <p>Your personal dashboard for discovering competitions, practicing pitches, and building your startup step by step.</p>
+                        <a href="https://app.altitut.ai" target="_blank" class="cta-button" style="width: 100%; box-sizing: border-box;">Launch Web App</a>
+                    </div>
+
+                    <div class="resource-link-card">
+                        <h3>Startup Showcase</h3>
+                        <p>See what other student founders are building. Browse winning ideas and validated ventures from the Altitut community.</p>
+                        <a href="https://altitut.ai/startups" target="_blank" class="cta-button outline" style="width: 100%; box-sizing: border-box;">View Startups</a>
+                    </div>
+
+                    <div class="resource-link-card">
+                        <h3>iOS App</h3>
+                        <p>Practice your pitch on the go, track competition deadlines, and manage your startup journey from anywhere.</p>
+                        <a href="https://apps.apple.com/us/app/altitut/id6753959215" target="_blank" class="app-store-badge" aria-label="Download Altitut on the App Store">
+                            <img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="Download on the App Store">
+                        </a>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- Section: Build Your MVP -->
+            <h2 class="detail-subtitle">From Idea to MVP</h2>
+            <div class="detail-text">
+                <p>Competitions reward more than a great pitch—they reward traction. Use Altitut's integrated workspace to validate assumptions through customer discovery interviews, develop your minimum viable product, and present evidence of product-market fit that wins over judges and investors.</p>
+                <img src="images/MVP-hq.png" alt="Altitut MVP builder and customer discovery interface" class="detail-image">
+            </div>
+
+            <!-- Section: XP & Rewards -->
+            <h2 class="detail-subtitle">Earn XP, Get Rewards</h2>
+            <div class="detail-text">
+                <p>Every step you take on Altitut earns you <strong>XP points</strong>. Complete learning modules, practice your pitch, validate your idea, and hit entrepreneurship milestones — each one adds to your score.</p>
+                <p>Redeem your XP for <strong>real items</strong> — from startup swag and books to gift cards and premium tools — all available on the <a href="https://store.altitut.ai" target="_blank" style="color: #081e3f; font-weight: 700; text-decoration: underline;">Altitut Store</a>.</p>
+
+                <img src="images/Store.png" alt="Altitut Store — redeem XP for real items like the World's Best Founder mug" class="detail-image" style="margin-top: 16px;">
+                <div style="text-align: center; margin-top: 24px;">
+                    <a href="https://store.altitut.ai" target="_blank" class="cta-button" style="font-size: 0.95em; padding: 12px 32px;">Visit the Store</a>
+                </div>
+            </div>
+            <!-- Final CTA -->
+            <h2 class="detail-subtitle">Start Building Your Startup Today</h2>
+            <div class="detail-text">
+                <p>Enter your <strong>@fiu.edu</strong> email to instantly see which competitions, grants, and accelerator programs you're eligible to win. It's free, and it takes less than a minute.</p>
+                <div style="text-align: center; margin-top: 32px;">
+                    <a href="https://app.altitut.ai" class="cta-button secondary" style="font-size: 1.15em; padding: 16px 40px; letter-spacing: 0.5px;" target="_blank">Find Funding Now</a>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+</body>
+</html>

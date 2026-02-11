@@ -1,0 +1,156 @@
+/* ==========================================================================
+   FIU Integration Stylesheet — Altitut × Pino Center
+   Matches the visual language of business.fiu.edu/pino
+   ========================================================================== */
+
+/* --- Card Component (Grid) --- */
+.pino-card-wrapper {
+  display: inline-block;
+  width: 100%;
+  text-decoration: none;
+  font-family: "frank-new", Helvetica, Arial, sans-serif;
+  overflow: hidden;
+  background: #fff;
+}
+
+.thumb-grid-wrapper {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+}
+
+.thumb-grid-wrapper img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  aspect-ratio: 4/5; 
+}
+
+.card-content {
+  background-color: #081e3f; /* FIU Navy */
+  min-height: 80px;
+  padding: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  transition: background-color 0.2s ease;
+}
+
+.card-content span {
+  color: #ffcc00; /* FIU Gold */
+  font-size: 18px;
+  font-weight: 700;
+  text-transform: uppercase;
+  line-height: 1.2;
+  letter-spacing: 1px;
+}
+
+.pino-card-wrapper:hover .card-content {
+  background-color: #06152e;
+}
+
+
+/* --- Detail Page Layout --- */
+.detail-page-container {
+  font-family: "frank-new", Helvetica, Arial, sans-serif;
+  color: #333;
+  line-height: 1.7;
+}
+
+.content-wrapper {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 40px 15px;
+}
+
+.detail-title {
+  color: #081e3f;
+  font-size: 2.4rem;
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 24px;
+  line-height: 1.15;
+}
+
+.detail-subtitle {
+  color: #081e3f;
+  font-size: 1.75rem;
+  font-weight: 700;
+  margin-top: 48px;
+  margin-bottom: 16px;
+  border-bottom: 3px solid #ffcc00; /* FIU Gold accent */
+  padding-bottom: 8px;
+  display: inline-block;
+}
+
+.detail-text {
+  font-size: 1.05rem;
+  margin-bottom: 20px;
+  color: #333;
+  line-height: 1.7;
+}
+
+.detail-text ul {
+  margin-left: 20px;
+  margin-top: 10px;
+}
+
+.detail-text li {
+  margin-bottom: 8px;
+}
+
+
+/* --- Buttons --- */
+.cta-button {
+  display: inline-block;
+  background-color: #bfa57d; /* Gold/Tan – Pino Center accent */
+  color: #081e3f;
+  padding: 12px 24px;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 0.95rem;
+  margin-top: 16px;
+  transition: background-color 0.25s, color 0.25s;
+  text-align: center;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.cta-button:hover {
+  background-color: #a89060;
+  color: #fff;
+}
+
+/* Navy button variant */
+.cta-button.secondary {
+  background-color: #081e3f;
+  border: 1px solid #081e3f;
+  color: #fff;
+}
+
+.cta-button.secondary:hover {
+  background-color: #06152e;
+}
+
+/* Outline button variant */
+.cta-button.outline {
+  background-color: transparent;
+  color: #081e3f;
+  border: 2px solid #081e3f;
+}
+
+.cta-button.outline:hover {
+  background-color: #081e3f;
+  color: #fff;
+}
+
+
+/* --- Resource Grid --- */
+.resource-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 16px;
+  margin-top: 24px;
+}
